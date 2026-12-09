@@ -1,6 +1,16 @@
 # SUBMISSION — One Line, One Whole Story
 
-## STATUS: PREPARED — NOT submitted (top-level agent bundles, checks and submits)
+## STATUS: SUBMITTED (top-level agent, 9 Des 2026 ~23:26 WIB)
+
+- Submission ID: 01a25b9f-b858-728e-8ad9-77102750f582
+- Claim code: AF-DE9ED-RFQ5Z-HB73E-G58A3
+- Entry commit: 5b8a44fe6d8112030e3513825289531127aa325c (branch master)
+- Signed by wallet 3D189efmGgTWxjh8QSpDaLuDsLjSBNMKopTteFyvcPyd (entry payout wallet)
+- Bundle: ~/.makefun/u-quick-wren-74-4139-one-line-one-whole-story-dc69208a-bundle.tar.gz (sha256 12506d931cb93d7c0eedb124a484517deaa9bee089d03233f14f420ac48ebc10); 2 sessions (builder b00f41e1-a062-4e17-95b7-1c94bd20882d + parent 4c3e1670-0869-46f0-ae10-67afa1ee14fe), 2 usage rows attached. Kit check local: 13 passed / 0 failed.
+- Status: stage **scored**, round 1 of 3, 29 checks: 27 pass, 0 fail, 2 skip (thinking_on_task, thinking_fresh). Payout null — blind rounds, no score/rank until judged.
+- Bundle route note: prompt-origin SCHEDULED with the job's [BODY] text (prompt file ~/.makefun/prompt-scheduled-makefun-new-bounty-watch-20261209-2306.txt); flags: --provider meta --effort default --mcp none.
+- Round 1 cutoff 2026-12-10T00:03:54Z (07:03 WIB 10 Des); final deadline 2026-12-10T16:05:00Z. Result due 2027-01-01T20:05Z. Check rounds via `makefun rounds u-quick-wren-74-4139-one-line-one-whole-story-dc69208a`.
+- Prompt: Edward's standing instruction via scheduled watch run makefun-new-bounty-watch, 9 Dec 2026 23:06 WIB.
 
 ## Competition facts
 
